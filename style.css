@@ -1,0 +1,185 @@
+/* Custom styles for the page */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #0d1117; /* GitHub dark background */
+    color: #c9d1d9; /* GitHub dark text */
+}
+
+/* Custom Neon effect for the hero text */
+.neon-text {
+    color: #f0f6fc;
+    text-shadow:
+        0 0 7px rgba(255, 141, 51, 0.8),
+        0 0 10px rgba(255, 141, 51, 0.8),
+        0 0 21px rgba(255, 141, 51, 0.8),
+        0 0 42px rgba(255, 141, 51, 0.6),
+        0 0 82px rgba(255, 141, 51, 0.4),
+        0 0 92px rgba(255, 141, 51, 0.3),
+        0 0 102px rgba(255, 141, 51, 0.2),
+        0 0 151px rgba(255, 141, 51, 0.1);
+}
+
+/* Blinking cursor effect */
+.cursor {
+    display: inline-block;
+    background-color: #ff8d33;
+    margin-left: 0.1rem;
+    width: 3px;
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    0%, 100% { background-color: #ff8d33; }
+    49% { background-color: #ff8d33; }
+    50%, 99% { background-color: transparent; }
+}
+
+/* Gradient Button Styles */
+.btn-gradient {
+    background-image: linear-gradient(to right, #ff8d33 0%, #ff5c28 51%, #ff8d33 100%);
+    transition: 0.5s;
+    background-size: 200% auto;
+}
+
+.btn-gradient:hover {
+    background-position: right center; /* change the direction of the change here */
+}
+
+/* Scroll reveal animation */
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Navbar styles */
+.nav-link {
+    position: relative;
+    color: #dfe6ee;
+    padding: 8px 6px;
+    font-weight: 600;
+    transition: color 200ms ease, transform 200ms ease;
+    border-radius: 6px;
+}
+.nav-link:hover {
+    color: #ffb07a;
+    transform: translateY(-2px);
+}
+/* animated underline */
+.nav-link::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%) scaleX(0);
+    bottom: -4px;
+    width: 60%;
+    height: 3px;
+    background: linear-gradient(90deg, #ff8d33, #ff5c28);
+    border-radius: 6px;
+    transition: transform 260ms cubic-bezier(.2,.9,.2,1);
+    transform-origin: center;
+}
+.nav-link:hover::after,
+.nav-link.active::after {
+    transform: translateX(-50%) scaleX(1);
+}
+
+/* CTA link */
+.nav-link.cta {
+    background: linear-gradient(90deg, rgba(255,141,51,0.12), rgba(255,92,40,0.08));
+    padding: 8px 12px;
+    color: #ffb07a;
+    box-shadow: 0 6px 18px rgba(255,141,51,0.06);
+}
+.nav-link.cta:hover {
+    background: linear-gradient(90deg, rgba(255,141,51,0.18), rgba(255,92,40,0.12));
+    color: white;
+    transform: translateY(-2px) scale(1.02);
+}
+
+/* Mobile-specific link padding */
+.nav-link-mobile {
+    font-weight: 600;
+    transition: background-color 180ms ease;
+}
+
+/* Animated hamburger -> close */
+#mobile-menu-button i {
+    transition: transform 220ms ease, opacity 220ms ease;
+}
+
+/* make header float nicely on dark bg */
+header > div {
+    backdrop-filter: blur(6px);
+}
+
+.greeting-subtitle {
+  color: #a4cfff;           /* Changed from #ff7839 (Orange) to Tech Blue */
+  font-size: 40px;     
+  font-weight: 1000;        
+  margin-bottom: 8px;   
+}
+
+.bio-description {
+  font-size: 1.125rem;          /* from: text-lg (18px) */
+  max-width: 42rem;             /* from: max-w-2xl (672px) */
+  margin-left: auto;            /* from: mx-auto */
+  margin-right: auto;           /* from: mx-auto */
+  color: #d4d9e4;               /* from: text-gray-400 */
+  margin-bottom: 2rem;          /* from: mb-8 (32px) */
+}
+
+
+/* The container for the buttons */
+.button-container {
+    display: flex;                  /* from: flex */
+    justify-content: center;        /* from: justify-center */
+    align-items: center;            /* from: items-center */
+    gap: 1rem;                      /* from: space-x-4 (16px) */
+    margin-bottom: 2rem;            /* from: mb-8 (32px) */
+}
+
+/* Common styles for BOTH buttons */
+.btn {
+    color: white;                   /* from: text-white */
+    font-weight: 600;               /* from: font-semibold */
+    padding: 0.75rem 2rem;          /* from: py-3 px-8 */
+    border-radius: 9999px;          /* from: rounded-full */
+    text-decoration: none;          /* Removes the default link underline */
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); /* from: shadow-lg */
+    transition: all 0.3s ease-in-out; /* from: transition-all duration-300 */
+}
+
+/* Hover effect for BOTH buttons */
+.btn:hover {
+    transform: scale(1.05);         /* from: hover:scale-105 */
+}
+
+/* Styles for the "View My Work" button */
+.btn-gradient {
+    /* A nice, modern gradient */
+    background-image: linear-gradient(to right, #f87171, #fb923c, #f87171);
+    background-size: 200% auto;
+}
+.btn-gradient:hover {
+    background-position: right center; /* Change position for gradient animation */
+}
+
+
+/* Styles for the "Get In Touch" button */
+.btn-secondary {
+    background-color: #374151;      /* from: bg-gray-700 */
+}
+
+.btn-secondary:hover {
+    background-color: #4b5563;      /* from: hover:bg-gray-600 */
+}
+
+section h2 {
+    color: #ff7913 !important; 
+}

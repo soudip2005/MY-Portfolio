@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soudip Laha | Portfolio</title>
+    
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Link to your CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="antialiased">
+
+    <!-- Header & Navbar -->
+    <header class="fixed top-4 left-1/2 transform -translate-x-1/2 w-[92%] md:w-11/12 lg:w-10/12 z-50 transition-all duration-300">
+        <div class="bg-gradient-to-r from-white/5 via-white/3 to-white/5 backdrop-blur-md border border-white/6 rounded-full shadow-lg px-4 py-2 flex items-center justify-between">
+            <a href="#home" class="flex items-center gap-3 no-underline">
+                <span class="w-10 h-10 rounded-full bg-gradient-to-br from-orange-400 to-orange-600 flex items-center justify-center text-white font-bold shadow-md">SL</span>
+                <span class="hidden sm:inline text-white font-semibold">Soudip Laha</span>
+            </a>
+
+            <!-- Desktop Navbar -->
+            <nav class="hidden md:flex items-center gap-6">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#certificates" class="nav-link">Certificates</a>
+                <a href="#resume" class="nav-link">Resume</a>
+                <a href="#contact" class="nav-link cta">Contact</a>
+            </nav>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-button" aria-label="Toggle menu" aria-expanded="false" class="md:hidden p-2 rounded-lg bg-white/6 backdrop-blur-sm">
+                <i class="fa-solid fa-bars text-white text-xl"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Navbar -->
+        <div id="mobile-menu" class="hidden md:hidden mt-3 bg-gradient-to-b from-white/3 to-white/2 border border-white/6 rounded-xl shadow-lg overflow-hidden">
+            <div class="flex flex-col">
+                <a href="#home" class="block py-3 px-6 text-white hover:bg-white/2 nav-link-mobile">Home</a>
+                <a href="#about" class="block py-3 px-6 text-white hover:bg-white/2 nav-link-mobile">About</a>
+                <a href="#projects" class="block py-3 px-6 text-white hover:bg-white/2 nav-link-mobile">Projects</a>
+                <a href="#certificates" class="block py-3 px-6 text-white hover:bg-white/2 nav-link-mobile">Certificates</a>
+                <a href="#resume" class="block py-3 px-6 text-white hover:bg-white/2 nav-link-mobile font-semibold">Resume</a>
+                <a href="#contact" class="block py-3 px-6 text-white hover:bg-white/2 nav-link-mobile font-semibold">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="min-h-screen flex items-center justify-center text-center bg-cover bg-center" style="background-image: linear-gradient(rgba(13, 17, 23, 0.45), rgba(13, 17, 23, 0.65)), url('assests/hrvhqbrv.png');">
+            <div class="container mx-auto px-6">
+                <div class="max-w-4xl mx-auto">
+                    <p class="greeting-subtitle">Hello, I'm Soudip Laha</p>
+                    <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight">
+                        <span id="typed-text" class="neon-text"></span><span class="cursor neon-text">&nbsp;</span>
+                    </h1>
+                    <p class="bio-description"> A 3rd-year IT student passionate about building modern web experiences and exploring AI.</p>
+                    
+                    <div class="button-container">
+                        <a href="#projects" class="btn btn-gradient">View My Work</a>
+                        <a href="#contact" class="btn btn-gradient">Get In Touch</a>
+                    </div>
+                    
+                    <div class="flex justify-center space-x-6">
+                        <a href="https://github.com" target="_blank" aria-label="GitHub Profile" class="text-gray-400 hover:text-orange-400 text-3xl transition-colors"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn Profile" class="text-gray-400 hover:text-orange-400 text-3xl transition-colors"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="https://twitter.com" target="_blank" aria-label="Twitter Profile" class="text-gray-400 hover:text-orange-400 text-3xl transition-colors"><i class="fa-brands fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <!-- About Section -->
+        <section id="about" class="py-20 md:py-32 bg-gray-900/50">
+            <div class="container mx-auto px-6">
+                <div class="grid md:grid-cols-5 gap-12 items-center reveal">
+                    <div class="md:col-span-2">
+                        <img src="assests/prifile.png" alt="Soudip Laha" class="rounded-full shadow-2xl w-full border-4 border-orange-500/20">
+                    </div>
+                    <div class="md:col-span-3">
+                        <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">About Me</h2>
+                        <p class="text-gray-400 mb-4 text-lg">Hello! I'm a 3rd-year IT student from Howrah with a deep passion for technology and problem-solving. My journey into development started with a simple "Hello World" and has since grown into a full-fledged passion for building elegant and efficient applications.</p>
+                        <p class="text-gray-400 mb-6 text-lg">I thrive on turning complex problems into simple, beautiful, and intuitive designs. I'm currently diving deep into web technologies and exploring the exciting possibilities of AI and machine learning.</p>
+                        <div class="flex flex-wrap gap-3">
+                            <span class="bg-orange-500/20 text-orange-300 text-sm font-medium px-4 py-2 rounded-md">HTML5 & CSS3</span>
+                            <span class="bg-orange-500/20 text-orange-300 text-sm font-medium px-4 py-2 rounded-md">JavaScript (ES6+)</span>
+                            <span class="bg-orange-500/20 text-orange-300 text-sm font-medium px-4 py-2 rounded-md">Python</span>
+                            <span class="bg-orange-500/20 text-orange-300 text-sm font-medium px-4 py-2 rounded-md">React</span>
+                            <span class="bg-orange-500/20 text-orange-300 text-sm font-medium px-4 py-2 rounded-md">Node.js</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-20 md:py-32 bg-[#161b22]">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12 reveal">
+                <h2 class="text-3xl md:text-4xl font-bold text-orange-400">Featured Projects</h2>
+                <p class="text-gray-400 mt-2">A collection of innovative projects built to solve real-world problems using modern web technologies and Transforming concepts into functional applications through code, creativity, and learning.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <div class="bg-gray-800 p-8 rounded-2xl shadow-lg hover:shadow-orange-500/10 transition-shadow duration-300 border border-gray-700/50 reveal">
+                    <h3 class="text-xl font-bold text-orange-400 mb-2">Web Termsly-Risk Analyzer AI</h3>
+                    <p class="text-gray-300 mb-4 leading-relaxed">
+                        Web-Termsly is an AI-powered privacy policy analyzer designed to protect users by scanning long, complex "Terms of Service" agreements for potential risks. By using Natural Language Processing (NLP), the system extracts specific clauses, classifies them into risk categories, and generates multi-lingual summaries for better accessibility.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-6">
+                        <span class="bg-gray-700 text-xs font-semibold text-orange-300 px-2 py-1 rounded-full">#Web-Scraping</span>
+                        <span class="bg-gray-700 text-xs font-semibold text-orange-300 px-2 py-1 rounded-full">#Python</span>
+                        <span class="bg-gray-700 text-xs font-semibold text-orange-300 px-2 py-1 rounded-full">#NLP</span>
+                        <span class="bg-gray-700 text-xs font-semibold text-orange-300 px-2 py-1 rounded-full">#PyTorch</span>
+                    </div>
+                    <a href="https://github.com/soudip2005/Web-Termsly-Risk-analyzer-" target="_blank" class="text-orange-400 font-semibold hover:text-white hover:underline transition-colors inline-flex items-center gap-1">
+                        View on GitHub <i class="fas fa-arrow-right text-xs ml-1"></i>
+                    </a>
+                </div>
+
+                <div class="bg-gray-800 p-8 rounded-2xl shadow-lg hover:shadow-orange-500/10 transition-shadow duration-300 border border-gray-700/50 reveal">
+                    <h3 class="text-xl font-bold text-orange-400 mb-2">Real Time ASL Detection System</h3>
+                    <p class="text-gray-300 mb-4 leading-relaxed">
+                        A real-time American Sign Language (ASL) detection system that recognizes hand gestures and converts them into text and speech. The system supports letters, numbers, and basic mathematical operations.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-6">
+                        <span class="bg-gray-700 text-xs font-semibold text-orange-300 px-2 py-1 rounded-full">#Python</span>
+                        <span class="bg-gray-700 text-xs font-semibold text-orange-300 px-2 py-1 rounded-full">#OpenCV</span>
+                        <span class="bg-gray-700 text-xs font-semibold text-orange-300 px-2 py-1 rounded-full">#Tkinter</span>
+                        <span class="bg-gray-700 text-xs font-semibold text-orange-300 px-2 py-1 rounded-full">#NumPy</span>
+                        <span class="bg-gray-700 text-xs font-semibold text-orange-300 px-2 py-1 rounded-full">#MediaPipe</span>
+                    </div>
+                    <a href="https://github.com/soudip2005/REAL-TIME-American-Sign-Language-DETECTION" target="_blank" class="text-orange-400 font-semibold hover:text-white hover:underline transition-colors inline-flex items-center gap-1">
+                        View on GitHub <i class="fas fa-arrow-right text-xs ml-1"></i>
+                    </a>
+                </div>
+
+                <div class="bg-gray-800 p-8 rounded-2xl shadow-lg hover:shadow-orange-500/10 transition-shadow duration-300 border border-gray-700/50 reveal">
+                    <h3 class="text-xl font-bold text-orange-400 mb-2">Ludo Game</h3>
+                    <p class="text-gray-300 mb-4 leading-relaxed">
+                        A modern web-based implementation of the classic Ludo board game with support for both human and bot players.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-6">
+                        <span class="bg-gray-700 text-xs font-semibold text-orange-300 px-2 py-1 rounded-full">#Javascript</span>
+                        <span class="bg-gray-700 text-xs font-semibold text-orange-300 px-2 py-1 rounded-full">#Css</span>
+                        <span class="bg-gray-700 text-xs font-semibold text-orange-300 px-2 py-1 rounded-full">#Html</span>
+                    </div>
+                    <a href="https://github.com/soudip2005/Ludo-Game" target="_blank" class="text-orange-400 font-semibold hover:text-white hover:underline transition-colors inline-flex items-center gap-1">
+                        View on GitHub <i class="fas fa-arrow-right text-xs ml-1"></i>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+        
+        <!-- Projects, Certificates and Resume remain in place -->
+
+    </main>
+
+    <!-- Certificates Section -->
+    <section id="certificates" class="py-20 md:py-32 bg-gray-900/70">
+        <div class="container mx-auto px-6 reveal">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-orange-400 mb-6">Certificates</h2>
+                <p class="text-gray-300 max-w-2xl mx-auto mb-8 text-lg">
+                    Validating my expertise through industry-recognized certifications and continuous learning in cloud computing, AI, and development.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <div class="bg-gray-800 p-8 rounded-2xl shadow-lg hover:shadow-orange-500/10 transition-shadow duration-300 border border-gray-700/50">
+                    <h3 class="text-xl font-bold text-orange-400 mb-2">Google Cloud Foundations</h3>
+                    <p class="text-gray-300 text-sm mb-6 leading-relaxed">
+                        Mastered core infrastructure concepts including networking, security, and application deployment on GCP.
+                    </p>
+                    <a href="#" class="text-orange-400 font-semibold text-sm hover:text-white hover:underline transition-colors">
+                        View Credential
+                    </a>
+                </div>
+
+                <div class="bg-gray-800 p-8 rounded-2xl shadow-lg hover:shadow-orange-500/10 transition-shadow duration-300 border border-gray-700/50">
+                    <h3 class="text-xl font-bold text-orange-400 mb-2">Machine Learning Specialization</h3>
+                    <p class="text-gray-300 text-sm mb-6 leading-relaxed">
+                        Comprehensive training in supervised learning, neural networks, and deep learning algorithms using Python.
+                    </p>
+                    <a href="#" class="text-orange-400 font-semibold text-sm hover:text-white hover:underline transition-colors">
+                        View Credential
+                    </a>
+                </div>
+
+                <div class="bg-gray-800 p-8 rounded-2xl shadow-lg hover:shadow-orange-500/10 transition-shadow duration-300 border border-gray-700/50">
+                    <h3 class="text-xl font-bold text-orange-400 mb-2">Full Stack Development</h3>
+                    <p class="text-gray-300 text-sm mb-6 leading-relaxed">
+                        Hands-on certification covering modern web technologies including React, Node.js, and database management.
+                    </p>
+                    <a href="#" class="text-orange-400 font-semibold text-sm hover:text-white hover:underline transition-colors">
+                        View Credential
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Resume Section (placed after Certificates) -->
+    <section id="resume" class="py-20 md:py-32 bg-[#161b22] relative overflow-hidden">
+        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-72 h-72 bg-orange-500/10 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-72 h-72 bg-orange-600/10 rounded-full blur-3xl"></div>
+
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="grid md:grid-cols-2 gap-12 items-center reveal">
+                
+                <div class="text-center md:text-left">
+                    <h2 class="text-3xl md:text-4xl font-bold text-orange-400 mb-6">Resume</h2>
+                    <p class="text-gray-300 text-lg mb-6 leading-relaxed">
+                        Ready to collaborate? <br> 
+                        Check out my resume to see a detailed history of my experience, technical skills, and academic achievements.
+                    </p>
+                    
+                    <div class="mb-8">
+                        <p class="text-sm text-gray-500 uppercase tracking-widest font-semibold mb-3">Key Highlights</p>
+                        <div class="flex flex-wrap gap-2 justify-center md:justify-start">
+                            <span class="px-3 py-1 bg-gray-800 text-gray-300 text-xs rounded border border-gray-700">Full Stack Dev</span>
+                            <span class="px-3 py-1 bg-gray-800 text-gray-300 text-xs rounded border border-gray-700">AI Integration</span>
+                            <span class="px-3 py-1 bg-gray-800 text-gray-300 text-xs rounded border border-gray-700">Problem Solving</span>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                        <a href="assests/Soudip_Laha_Resume.pdf" download class="btn-gradient text-white font-semibold py-3 px-8 rounded-full shadow-lg transform hover:scale-105 transition-transform duration-300 flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-download"></i> Download PDF
+                        </a>
+                        <a href="assests/Soudip_Laha_Resume.pdf" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-orange-400 underline decoration-1 underline-offset-4 transition-colors duration-300">
+                            Open in new tab
+                        </a>
+                    </div>
+                </div>
+
+                <div class="flex justify-center md:justify-end">
+                    <div class="relative group">
+                        <div class="absolute -inset-1 bg-gradient-to-r from-orange-600 to-orange-400 rounded-lg blur opacity-25 group-hover:opacity-50 transition duration-1000 group-hover:duration-200"></div>
+                        
+                        <div class="relative w-64 h-80 bg-white rounded-lg shadow-2xl transform rotate-3 transition-transform duration-500 group-hover:rotate-0 flex flex-col overflow-hidden">
+                            <div class="h-1/4 bg-gray-100 border-b border-gray-200 p-4 flex flex-col justify-end">
+                                <div class="w-16 h-16 bg-gray-300 rounded-full mb-2 mx-auto">
+                                    <img src="assests/prifile.png" class="w-full h-full object-cover rounded-full opacity-80" alt="Avatar">
+                                </div>
+                            </div>
+                            <div class="p-4 space-y-3 bg-white flex-1">
+                                <div class="h-4 bg-gray-200 rounded w-3/4 mx-auto"></div> <div class="h-2 bg-gray-100 rounded w-full mt-4"></div>
+                                <div class="h-2 bg-gray-100 rounded w-5/6"></div>
+                                <div class="h-2 bg-gray-100 rounded w-full"></div>
+                                <div class="h-2 bg-gray-100 rounded w-4/5"></div>
+                                
+                                <div class="flex gap-2 mt-4">
+                                    <div class="h-12 bg-gray-100 rounded w-1/2"></div>
+                                    <div class="h-12 bg-gray-100 rounded w-1/2"></div>
+                                </div>
+                            </div>
+                            
+                            <a href="assests/Soudip_Laha_Resume.pdf" target="_blank" class="absolute inset-0 bg-gray-900/80 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 cursor-pointer">
+                                <span class="text-white font-semibold border border-white/30 px-4 py-2 rounded-full backdrop-blur-sm">View Resume</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section (moved after Resume) -->
+    <section id="contact" class="py-20 md:py-32 text-center bg-[#161b22]">
+        <div class="container mx-auto px-6 reveal">
+            <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Let's Build Something Together</h2>
+            <p class="text-lg text-gray-400 max-w-2xl mx-auto mb-8">I'm currently looking for new opportunities and collaborations. My inbox is always open, whether for a potential project or just to say hi!</p>
+            <a href="mailto:youremail@example.com" class="btn-gradient text-white font-bold py-4 px-10 rounded-full shadow-lg text-lg transform hover:scale-105 transition-transform duration-300 inline-block">Say Hello</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 py-8">
+        <div class="container mx-auto px-6 text-center text-gray-500">
+            <div class="flex justify-center space-x-6 mb-4">
+                <a href="https://github.com" target="_blank" aria-label="GitHub Profile" class="hover:text-orange-400 text-2xl transition-colors"><i class="fa-brands fa-github"></i></a>
+                <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn Profile" class="hover:text-orange-400 text-2xl transition-colors"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://twitter.com" target="_blank" aria-label="Twitter Profile" class="hover:text-orange-400 text-2xl transition-colors"><i class="fa-brands fa-twitter"></i></a>
+            </div>
+            <p>&copy; 2025 Soudip Laha. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Link to your JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
+
